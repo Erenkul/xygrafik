@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Frame</class>
+ <widget class="QFrame" name="Frame">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>429</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Frame</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* =========================
+   ROOT FRAME (light gradient)
+   ========================= */
+QFrame#Frame {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ffffff,
+                                stop:1 #f2f6ff);
+    border: 1px solid rgba(60, 90, 160, 0.18);
+    border-radius: 14px;
+}
+
+/* Genel font/renk hissi */
+QFrame#Frame * {
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+    color: #1f2a44;
+}
+
+/* =========================
+   QDateTimeEdit
+   ========================= */
+QFrame#Frame QDateTimeEdit {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(60, 90, 160, 0.20);
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+QFrame#Frame QDateTimeEdit:focus {
+    border: 1px solid rgba(60, 90, 160, 0.35);
+}
+
+/* Arrow button (drop-down) */
+QFrame#Frame QDateTimeEdit::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 26px;
+    border-left: 1px solid rgba(60, 90, 160, 0.15);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ffffff,
+                                stop:1 #eaf1ff);
+}
+
+QFrame#Frame QDateTimeEdit::down-arrow {
+    width: 10px;
+    height: 10px;
+}
+
+/* Popup calendar */
+QFrame#Frame QCalendarWidget QWidget {
+    background: #ffffff;
+}
+QFrame#Frame QCalendarWidget QToolButton {
+    background: transparent;
+    border: none;
+    padding: 6px 10px;
+}
+QFrame#Frame QCalendarWidget QAbstractItemView {
+    background: #ffffff;
+    selection-background-color: rgba(120, 160, 255, 0.35);
+    selection-color: #1f2a44;
+    border: 1px solid rgba(0,0,0,0.08);
+}
+
+/* =========================
+   ComboBox
+   ========================= */
+QFrame#Frame QComboBox {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(60, 90, 160, 0.20);
+    border-radius: 10px;
+    padding: 5px 10px;
+    padding-right: 28px;  /* ok için yer */
+}
+
+QFrame#Frame QComboBox:hover {
+    border: 1px solid rgba(60, 90, 160, 0.32);
+}
+
+QFrame#Frame QComboBox:focus {
+    border: 1px solid rgba(60, 90, 160, 0.45);
+}
+
+QFrame#Frame QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 26px;
+    border-left: 1px solid rgba(60, 90, 160, 0.15);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ffffff,
+                                stop:1 #eaf1ff);
+}
+
+QFrame#Frame QComboBox::down-arrow {
+    width: 10px;
+    height: 10px;
+}
+
+QFrame#Frame QComboBox QAbstractItemView {
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.10);
+    selection-background-color: rgba(120, 160, 255, 0.35);
+    selection-color: #1f2a44;
+    outline: 0;
+}
+
+/* =========================
+   PushButton (X button)
+   ========================= */
+QFrame#Frame QPushButton#pushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ffffff,
+                                stop:1 #ffe9ea);
+    border: 1px solid rgba(200, 60, 70, 0.30);
+    border-radius: 10px;
+    padding: 6px 10px;
+    font-weight: 600;
+    color: #7a1d24;
+}
+
+QFrame#Frame QPushButton#pushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ffffff,
+                                stop:1 #ffd6d8);
+    border: 1px solid rgba(200, 60, 70, 0.45);
+}
+
+QFrame#Frame QPushButton#pushButton:pressed {
+    background: #ffc7ca;
+}
+
+/* =========================
+   LCDNumber
+   ========================= */
+QFrame#Frame QLCDNumber#lcdNumber {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ffffff,
+                                stop:1 #eef4ff);
+    border: 1px solid rgba(60, 90, 160, 0.20);
+    border-radius: 10px;
+    padding: 4px;
+}
+
+/* Segment rengi (bazı stillerde etkili) */
+QFrame#Frame QLCDNumber {
+    color: #274a9b;
+}
+
+/* =========================
+   GraphicsView (chart area)
+   ========================= */
+QFrame#Frame QGraphicsView#graphicsView {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ffffff,
+                                stop:1 #f7f9ff);
+    border: 1px solid rgba(60, 90, 160, 0.18);
+    border-radius: 14px;
+}
+
+QFrame#Frame QGraphicsView#graphicsView:focus {
+    border: 1px solid rgba(60, 90, 160, 0.40);
+}</string>
+  </property>
+  <widget class="QDateTimeEdit" name="dateTimeEdit">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>261</width>
+     <height>23</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>0</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>X</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="comboBox">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>40</y>
+     <width>251</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <item>
+    <property name="text">
+     <string>A</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>B</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QLCDNumber" name="lcdNumber">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>390</y>
+     <width>64</width>
+     <height>23</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QGraphicsView" name="graphicsView">
+   <property name="geometry">
+    <rect>
+     <x>15</x>
+     <y>71</y>
+     <width>371</width>
+     <height>301</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
